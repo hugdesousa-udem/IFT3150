@@ -37,3 +37,18 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# env files
+.env
+.env*.local
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+logs/
+
+# IDE
+.idea/
+.vscode/
