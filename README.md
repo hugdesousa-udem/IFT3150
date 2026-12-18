@@ -48,8 +48,8 @@ data/         Catégories de services et données de test
 Prérequis : Node.js 20+, Python 3.11+ et une base PostgreSQL.
 
 ```bash
-git clone https://github.com/hugdesousa/helpr.git
-cd helpr
+git clone https://github.com/hugdesousa/IFT3150.git
+cd IFT3150
 
 # Variables d'environnement
 cp .env.example .env.local   # puis remplir les valeurs
